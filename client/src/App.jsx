@@ -1,8 +1,8 @@
 import "./App.css";
-// Importando o outlet, do REA
+
 import { Outlet } from "react-router-dom";
 
-// Importação dos componentes do bootstrap
+
 import Container from "react-bootstrap/Container"
 
 function App() {

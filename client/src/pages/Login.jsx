@@ -1,4 +1,4 @@
-// Importação dos componentes do bootstrap
+
 import FloatingLabel from "react-bootstrap/FloatingLabel";
 import Row from "react-bootstrap/Row";
 import Col from "react-bootstrap/Col";
@@ -7,61 +7,56 @@ import Button from "react-bootstrap/Button";
 import Container from "react-bootstrap/Container";
 import Alert from "react-bootstrap/Alert";
 
-// Importação do icone de login
 import Syntrex from "../assets/Syntrex.png";
 
-// importando o hook para verificar o login, vindo do useUsuarios
+
 import { useVerificaLogin } from "../hooks/useUsuarios";
 
-// Importando a função useform do pacote hook-form
+
 import { useForm } from "react-hook-form";
 
-//Importando o useState para tratar de variáveis
+
 import { useState } from "react";
 
-// importação do Navigate para transitar entre as páginas
+
 import { useNavigate } from "react-router-dom"
 
 const Login = () => {
-  // register = cria um objeto com os valores retirados dos inputs
-  // handleSumbit = envia os dados formulário, caso dê erro ou sucesso
-  // formState { errors } = objeto que guarda uma lista de erros que aconteceram na tentativa do envio
+
   const {
     register,
     handleSubmit,
     formState: { errors },
   } = useForm();
 
-  // Váriavel para classes do Alert
+
   const [alertaClasse, setAlertaClasse] = useState("d-none")
 
-  // Usando apenas a função verificaLogin, que importei do hook
+  
   const { verificaLogin } = useVerificaLogin()
   
-  //Criando o navigate
+
   const navigate = useNavigate()
 
-  // Caso o envio dê certo
-  // data = objeto com todas as informações preenchidas nos campos do formulário
+  
   const onSubmit = (data) => {
     console.log("Dados enviados:", data);
 
-    // Cria uma variável para armazenar a resposta completa que veio da função
+ 
     const resposta = verificaLogin(data)
 
-    // Caso a resposta seja positiva mostra o alerta e leva ele pra home
+
     if(resposta === "Login efetuado com sucesso"){
         alert(resposta)
         navigate("/home")
     }
-    // Se não, avita o alerta
+ 
     else{
       setAlertaClasse("my-3 w-75 mx-auto")
     }
   };
 
-  // Caso o envio dê errado
-  // errors = objeto com todos os erros do envio
+
   const onError = (errors) => {
     console.log("Erros:", errors);
   };
@@ -69,22 +64,21 @@ const Login = () => {
   return (
     <div>
       <Container className="justify-content-center align-content-center min-vh-100">
-        {/* Linha para campos de login e icone */}
+       
         <Row>
-          {/* Coluna com o ícone da página */}
+      
           <Col>
-            {/* ícone de login */}
+    
             <img src={Syntrex} alt="Logo da Syntrex" style={{ width: "600px" }} />
           </Col>
-          {/* Coluna com os campos de login */}
+          
           <Col className="d-flex flex-column">
             <Form 
               style={{ width: "75%", margin: "auto", textAlign: "center" }}
-              // Utilizar o evento onSubmit pra envio do formulário
-              // e o HandleSubmit vindo do hookForm
+            
               onSubmit={handleSubmit(onSubmit,onError)}>
 
-              {/* Caixinha de email */}
+            
               <FloatingLabel
                 controlId="inputEmail"
                 label="Email"
@@ -102,9 +96,9 @@ const Login = () => {
                  })} />
                  {errors.email && (<p className="error">{errors.email.message}</p>) }
               </FloatingLabel>
-              {/* Fim de caixinha de email */}
+      
 
-              {/* Caixinha de senha */}
+            
               <FloatingLabel
                 controlId="inputSenha"
                 label="Senha"
@@ -117,22 +111,21 @@ const Login = () => {
                   })} />
                  {errors.senha && (<p className="error">{errors.senha.message}</p>) }
               </FloatingLabel>
-              {/* Fim de caixinha de senha */}
+           
 
-              {/* Botão pra envio */}
+           
                <Button
                 variant="primary"
                 type="submit"
                 className="mb-5"
                 size="lg"
-                style={{ backgroundColor: "#28a745", borderColor: "#28a745" }} // verde customizado
+                style={{ backgroundColor: "#28a745", borderColor: "#28a745" }} 
                 
               >
                 Login
               </Button>
 
-              {/* Alerta, caso haja algum erro */}
-              {/* <Alert variant="danger" className="my-3 w-75 mx-auto"> */}
+              
               <Alert variant="danger" className={alertaClasse}>
                 Usuário ou senha inválidos
               </Alert>

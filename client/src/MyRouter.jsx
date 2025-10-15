@@ -1,6 +1,6 @@
 import { createBrowserRouter } from "react-router-dom"
 
-// Importação das páginas principais 
+
 import App from "./App.jsx"
 import PaginaErro from "./pages/PaginaErro.jsx"
 import Login from "./pages/Login.jsx"

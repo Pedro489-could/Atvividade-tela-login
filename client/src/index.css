@@ -4,7 +4,6 @@
     min-height: 100%;
 }
 
-/* Estilização das mensagens de erro */
 .error{
     color: red;
     font-size: 20px;

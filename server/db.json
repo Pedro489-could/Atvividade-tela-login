@@ -2,19 +2,19 @@
     "usuarios": [
         {
             "id": 1,
-            "nome": "Gustavo Blazechi",
-            "email": "gustavoblazechi@gmail.com",
-            "senha": "37",
+            "nome": "Lara Croft",
+            "email": "Lara@gmail.com",
+            "senha": "2",
             "tipo": "Administrador",
-            "imagemUrl": "https://observatoriodocinema.com.br/wp-content/uploads/2021/12/greg-todo-mund-odeia.jpg"
+            "imagemUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFdXuXpFZrASvJjgxNXNMU3Jt9iDQN1IkQKg&s"
         },
         {
             "id": 2,
-            "nome": "Cristiano",
-            "email": "cristiano@gmail.com",
+            "nome": "Batman",
+            "email": "batman@gmail.com",
             "senha": "7",
             "tipo": "Gerente",
-            "imagemUrl": "https://conteudo.imguol.com.br/c/esporte/d6/2025/04/05/cristiano-ronaldo-durante-jogo-entre-al-hilal-e-al-nassr-no-campeonato-saudita-1743855177331_v2_450x450.jpg"
+            "imagemUrl": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2024/09/quadrinho-de-batman.jpg?w=1200&h=675&crop=1"
         },
         {
             "id": 3,
