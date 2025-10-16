@@ -69,10 +69,8 @@ const Login = () => {
       
           <Col>
     
-            <img src={Syntrex} alt="Logo da Syntrex" style={{ width: "600px" }} />
-          </Col>
-          
-          <Col className="d-flex flex-column">
+            <h1 style={{color : "white", margin :"30px", fontSize :"60px"}}>Acessar sua conta</h1>
+       
             <Form 
               style={{ width: "75%", margin: "auto", textAlign: "center" }}
             
@@ -119,7 +117,7 @@ const Login = () => {
                 type="submit"
                 className="mb-5"
                 size="lg"
-                style={{ backgroundColor: "#28a745", borderColor: "#28a745" }} 
+                style={{ backgroundColor: "#28a745", borderColor: "#28a745",width: "20%" }} 
                 
               >
                 Login
